@@ -19,6 +19,7 @@ public abstract class NatureObject : MonoBehaviour
     [SerializeField] private ToolType requiredTool = ToolType.None;
 
     public ToolType RequiredTool => requiredTool;
+    public virtual bool CanInteract => true;
 
     public abstract void Interact(PlayerToolController player);
 }

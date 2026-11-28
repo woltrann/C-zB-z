@@ -24,6 +24,8 @@ public class PlayerInteraction : MonoBehaviour
     private NatureObject currentObject;
     private CraftStation highlightedStation;
     private PlayerStorageInteraction storageInteraction;
+    private PlayerAnimationController animationController;
+    private CapsuleCollider playerCapsule;
     private WorldItem currentSelectedItem;
 
     private Collider[] nearbyObjects = new Collider[20];
@@ -32,6 +34,8 @@ public class PlayerInteraction : MonoBehaviour
     private void Awake()
     {
         storageInteraction = GetComponent<PlayerStorageInteraction>();
+        animationController = GetComponent<PlayerAnimationController>();
+        playerCapsule = GetComponent<CapsuleCollider>();
         if (playerTransform == null)
             playerTransform = transform;
     }
@@ -190,7 +194,28 @@ public class PlayerInteraction : MonoBehaviour
             return;
         }
 
-        currentObject.Interact(toolController);
+        NatureObject target = currentObject;
+        if (!target.isActiveAndEnabled || !target.CanInteract)
+            return;
+
+        ItemData equippedItem = toolController.CurrentItem;
+        if (!(target is CraftStation) && animationController != null && equippedItem != null &&
+            animationController.TryPlayToolUse(requiredTool, () => ApplyToolImpact(target, requiredTool, equippedItem)))
+            return;
+
+        target.Interact(toolController);
+    }
+
+    private void ApplyToolImpact(NatureObject target, ToolType requiredTool, ItemData equippedItem)
+    {
+        if (!isActiveAndEnabled || InventoryUI.IsInputBlocked || target == null ||
+            !target.isActiveAndEnabled || !target.CanInteract || toolController == null ||
+            toolController.CurrentItem != equippedItem || !toolController.HasTool(requiredTool))
+            return;
+
+        // Update has already selected the current target before the animation event.
+        if (currentObject == target)
+            target.Interact(toolController);
     }
 
 
@@ -345,6 +370,9 @@ private void TryCollectSelectedItem()
         if (itemData == null)
             return;
 
+        bool standingPickup = playerCapsule != null &&
+            selectedItem.transform.position.y > playerCapsule.bounds.min.y + playerCapsule.bounds.size.y * .38f;
+
         // Aletler çantaya deðil, sað ele takýlýr.
         if (itemData.ItemType == ItemType.Tool)
         {
@@ -362,6 +390,7 @@ private void TryCollectSelectedItem()
 
             if (equipped)
             {
+                animationController?.PlayPickup(standingPickup);
                 currentSelectedItem = null;
             }
 
@@ -385,6 +414,7 @@ private void TryCollectSelectedItem()
 
         if (collected)
         {
+            animationController?.PlayPickup(standingPickup);
             currentSelectedItem = null;
         }
     }

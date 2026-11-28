@@ -4912,7 +4912,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 555290117}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.22660992, y: 0.19622804, z: 0.17088297, w: 0.9385848}
+  m_LocalRotation: {x: 0.22660993, y: 0.19622804, z: 0.17088298, w: 0.9385848}
   m_LocalPosition: {x: -0.0014356475, y: 0.031814933, z: 0.017507603}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -13659,7 +13659,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1348100891}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.19060619, y: 0.008545426, z: 0.08861521, w: 0.9776214}
+  m_LocalRotation: {x: 0.1906062, y: 0.008545427, z: 0.08861522, w: 0.97762144}
   m_LocalPosition: {x: -0.0024575691, y: 0.08033643, z: 0.024413519}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -19445,7 +19445,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1969220041}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0042017587, y: -0.1221092, z: 0.13485731, w: 0.9833032}
+  m_LocalRotation: {x: -0.0042017587, y: -0.122109205, z: 0.13485731, w: 0.98330325}
   m_LocalPosition: {x: 0.0014358503, y: 0.024851024, z: -0.00089240714}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -20869,7 +20869,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2080683531}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.009628576, y: -0.090668105, z: 0.0886895, w: 0.9918774}
+  m_LocalRotation: {x: -0.009628576, y: -0.09066811, z: 0.0886895, w: 0.99187744}
   m_LocalPosition: {x: -0.0014328362, y: 0.025178054, z: 0.000011080898}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -22824,6 +22824,7 @@ GameObject:
   - component: {fileID: 95507706726425703}
   - component: {fileID: 95507706726425704}
   - component: {fileID: 95507706726425705}
+  - component: {fileID: 95507706726425706}
   m_Layer: 6
   m_Name: Character
   m_TagString: Untagged
@@ -25892,7 +25893,7 @@ Animator:
   m_GameObject: {fileID: 1482965967081050}
   m_Enabled: 1
   m_Avatar: {fileID: 9000000, guid: 3e7eeb78a6aa3934ab2d32d5cee9c8f2, type: 2}
-  m_Controller: {fileID: 9100000, guid: 212b3a957fa7bee41a0bf8c3b14ce293, type: 2}
+  m_Controller: {fileID: 9100000, guid: 321497ab58bec594eac3739dca1e6f8f, type: 2}
   m_CullingMode: 1
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -26075,6 +26076,18 @@ MonoBehaviour:
   viewCamera: {fileID: 1992644989}
   interactionDistance: 7
   interactionAngle: 90
+--- !u!114 &95507706726425706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1482965967081050}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d45582525e8874c961b4a20c439f20, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimationController
 --- !u!137 &137078676279158204
 SkinnedMeshRenderer:
   m_ObjectHideFlags: 0
@@ -30473,6 +30486,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Apple
       objectReference: {fileID: 0}
+    - target: {fileID: 8559908454440228866, guid: 67648a2040d7303409bc18b5d80a032f, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8627028882258064807, guid: 67648a2040d7303409bc18b5d80a032f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.86
@@ -31772,6 +31789,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Rock
       objectReference: {fileID: 0}
+    - target: {fileID: 5801704399441302240, guid: abbdae93abcb74a4490045ac41918bd8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -31946,6 +31967,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TreeBranch
       objectReference: {fileID: 0}
+    - target: {fileID: 4037543506332996687, guid: 614439a1191c1cc41853bddc0a143de7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5527428902397170848, guid: 614439a1191c1cc41853bddc0a143de7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.02
@@ -32097,6 +32122,10 @@ PrefabInstance:
     - target: {fileID: 7926668495574266621, guid: 155a2d0e401b82049a42cabc728f237d, type: 3}
       propertyPath: m_Name
       value: TreeTrunk1 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7926668495574266621, guid: 155a2d0e401b82049a42cabc728f237d, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
