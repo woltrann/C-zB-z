@@ -8,6 +8,7 @@ Shader "LowPolyWater/WaterShadedURP"
         _ShoreTex("Foam Texture", 2D) = "white" {}
         _FoamWidth("Shore Foam Width", Float) = 1.3
         _FoamTiling("Foam Tiling", Float) = 0.08
+        _ShallowAlpha("Shallow Water Opacity", Range(0,1)) = 0.45
         _Shininess("Specular Power", Float) = 80
     }
     SubShader
@@ -37,6 +38,7 @@ Shader "LowPolyWater/WaterShadedURP"
                 float4 _ShoreTex_ST;
                 float _FoamWidth;
                 float _FoamTiling;
+                float _ShallowAlpha;
                 float _Shininess;
             CBUFFER_END
 
@@ -78,14 +80,16 @@ Shader "LowPolyWater/WaterShadedURP"
                 float2 screenUV = GetNormalizedScreenSpaceUV(input.positionCS);
                 float sceneDepth = LinearEyeDepth(SampleSceneDepth(screenUV), _ZBufferParams);
                 float surfaceDepth = -TransformWorldToView(input.positionWS).z;
-                half edge = 1.0h - saturate((sceneDepth - surfaceDepth) / max(_FoamWidth, 0.01));
+                float waterDepth = max(0.0, sceneDepth - surfaceDepth);
+                half edge = 1.0h - saturate(waterDepth / max(_FoamWidth, 0.01));
                 float2 foamUV = input.positionWS.xz * _FoamTiling;
                 half noiseA = SAMPLE_TEXTURE2D(_ShoreTex, sampler_ShoreTex, foamUV + _Time.y * float2(0.017, 0.012)).r;
                 half noiseB = SAMPLE_TEXTURE2D(_ShoreTex, sampler_ShoreTex, foamUV * 1.37 - _Time.y * float2(0.011, 0.015)).r;
                 half foam = edge * smoothstep(0.16h, 0.55h, noiseA * noiseB);
                 color = lerp(color, _FoamColor.rgb, foam);
                 color = MixFog(color, input.fogFactor);
-                return half4(color, saturate(_BaseColor.a + foam * 0.1h));
+                half opacity = lerp(_ShallowAlpha, _BaseColor.a, saturate(waterDepth / 4.0));
+                return half4(color, saturate(opacity + foam * 0.1h));
             }
             ENDHLSL
         }
