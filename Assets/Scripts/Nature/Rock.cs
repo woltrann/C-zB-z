@@ -24,6 +24,8 @@ public class Rock : NatureObject
     private int currentHits;
     private bool isBroken;
 
+    public override bool CanInteract => !isBroken;
+
 
     // =========================================================
     // INTERACTION

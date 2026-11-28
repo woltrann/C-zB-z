@@ -35,6 +35,8 @@ public class Tree : NatureObject
     private int currentHits;
     private bool isFalling;
 
+    public override bool CanInteract => !isFalling;
+
     private Vector3 originalLocalEulerAngles;
 
 

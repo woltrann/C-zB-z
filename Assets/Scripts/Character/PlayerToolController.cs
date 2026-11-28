@@ -28,6 +28,8 @@ public class PlayerToolController : MonoBehaviour
     private int nextBeltSlotIndex;
 
     public ToolType CurrentTool => currentTool;
+    internal Transform RightHandSocket => rightHandSocket;
+    internal Transform CurrentToolTransform => currentWorldItem != null ? currentWorldItem.transform : null;
 
     public BeltData EquippedBelt => equippedBelt;
 
