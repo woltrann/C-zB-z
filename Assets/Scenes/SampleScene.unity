@@ -1468,8 +1468,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 45169454}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.06540313, z: -0, w: 0.99785894}
-  m_LocalPosition: {x: 45.846348, y: 11.761776, z: -605.1549}
+  m_LocalRotation: {x: -0, y: -0.078263886, z: -0, w: 0.9969327}
+  m_LocalPosition: {x: -82.05133, y: 13.07895, z: -213.34737}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1488,8 +1488,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 2, y: 2}
-  orbitDuration: 14
+  flightRadius: {x: 6, y: 5}
+  orbitDuration: 18
   startingAngle: 7.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -1695,8 +1695,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 53706178}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.052277934, z: -0, w: 0.9986326}
-  m_LocalPosition: {x: -630.18005, y: 10.53499, z: 242.02594}
+  m_LocalRotation: {x: -0, y: 0.060901023, z: -0, w: 0.9981438}
+  m_LocalPosition: {x: -106.026634, y: 13.409385, z: -49.43578}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1715,7 +1715,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 2.5}
+  flightRadius: {x: 7, y: 5}
   orbitDuration: 20
   startingAngle: 355
   verticalSway: 0.3
@@ -2218,6 +2218,33 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8446155583101250790, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
+--- !u!1 &74732987 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7619261397340321335, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
+  m_PrefabInstance: {fileID: 427345532}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &74732991
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 74732987}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2102720840835878252, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
 --- !u!1 &77715455
 GameObject:
   m_ObjectHideFlags: 0
@@ -2243,8 +2270,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 77715455}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.80627334, z: -0, w: 0.59154314}
-  m_LocalPosition: {x: 82.66479, y: 18.663534, z: 18.860012}
+  m_LocalRotation: {x: -0, y: 0.88242537, z: -0, w: 0.47045252}
+  m_LocalPosition: {x: -165.21394, y: 13.618212, z: -249.06418}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2263,8 +2290,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 1.5}
-  orbitDuration: 12
+  flightRadius: {x: 5, y: 4}
+  orbitDuration: 16
   startingAngle: 230
   verticalSway: 0.3
   bankingAngle: 8
@@ -2811,8 +2838,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 92583674}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.5389536, z: -0, w: 0.84233546}
-  m_LocalPosition: {x: -186.97961, y: 23.022755, z: -170.82678}
+  m_LocalRotation: {x: -0, y: 0.47185802, z: -0, w: 0.8816746}
+  m_LocalPosition: {x: -153.02943, y: 20.022778, z: -251.3137}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2831,8 +2858,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 13, y: 6}
-  orbitDuration: 24
+  flightRadius: {x: 24, y: 16}
+  orbitDuration: 32
   startingAngle: 315
   verticalSway: 0.8
   bankingAngle: 8
@@ -5255,8 +5282,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 227214122}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.9856661, z: -0, w: 0.16870789}
-  m_LocalPosition: {x: -278.87103, y: 13.625482, z: -251.8505}
+  m_LocalRotation: {x: -0, y: 0.99457, z: -0, w: 0.104069665}
+  m_LocalPosition: {x: -232.90884, y: 10.605337, z: -336.86826}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5275,8 +5302,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 1.5}
-  orbitDuration: 20
+  flightRadius: {x: 6, y: 5}
+  orbitDuration: 18
   startingAngle: 190
   verticalSway: 0.3
   bankingAngle: 8
@@ -5751,8 +5778,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 240548407}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.7492442, z: -0, w: 0.6622938}
-  m_LocalPosition: {x: -277.32892, y: 23.424341, z: -207.00708}
+  m_LocalRotation: {x: -0, y: -0.7677532, z: -0, w: 0.64074576}
+  m_LocalPosition: {x: -242.24693, y: 21.158495, z: -311.6474}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5771,8 +5798,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 13, y: 6}
-  orbitDuration: 20
+  flightRadius: {x: 28, y: 19}
+  orbitDuration: 30
   startingAngle: 105
   verticalSway: 0.8
   bankingAngle: 8
@@ -5905,8 +5932,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 250595542}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.9990518, z: -0, w: -0.043536853}
-  m_LocalPosition: {x: -293.0748, y: 14.166651, z: -248.37845}
+  m_LocalRotation: {x: -0, y: 0.99953413, z: -0, w: -0.030520044}
+  m_LocalPosition: {x: -248.99333, y: 13.296649, z: -230.7819}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5925,8 +5952,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 2}
-  orbitDuration: 16
+  flightRadius: {x: 7, y: 5}
+  orbitDuration: 20
   startingAngle: 177.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -5994,8 +6021,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 256059968}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7678035, z: -0, w: 0.6406855}
-  m_LocalPosition: {x: 205.81682, y: 71.525764, z: 604.7504}
+  m_LocalRotation: {x: -0, y: 0.819152, z: -0, w: 0.5735765}
+  m_LocalPosition: {x: -244.7101, y: 13.515639, z: -133.69846}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6014,8 +6041,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 1.5}
-  orbitDuration: 18
+  flightRadius: {x: 5, y: 5}
+  orbitDuration: 16
   startingAngle: 250
   verticalSway: 0.3
   bankingAngle: 8
@@ -6370,8 +6397,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 269130803}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.43737993, z: -0, w: 0.8992768}
-  m_LocalPosition: {x: -239.63278, y: 13.250983, z: -263.99313}
+  m_LocalRotation: {x: -0, y: 0.40760592, z: -0, w: 0.91315794}
+  m_LocalPosition: {x: -172.09625, y: 7.7617483, z: -336.1492}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6390,8 +6417,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 2}
-  orbitDuration: 12
+  flightRadius: {x: 7, y: 4}
+  orbitDuration: 20
   startingAngle: 327.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -6668,8 +6695,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 286788550}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.72236395, z: -0, w: 0.69151306}
-  m_LocalPosition: {x: 266.88272, y: 29.333767, z: 318.91864}
+  m_LocalRotation: {x: -0, y: -0.7193426, z: -0, w: 0.6946555}
+  m_LocalPosition: {x: -178.2181, y: 13.29663, z: -230.00381}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6688,8 +6715,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 3}
-  orbitDuration: 20
+  flightRadius: {x: 5, y: 4}
+  orbitDuration: 16
   startingAngle: 92.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -7068,8 +7095,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 299629557}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.15761869, z: -0, w: 0.9875001}
-  m_LocalPosition: {x: -244.37082, y: 28.337107, z: -241.96362}
+  m_LocalRotation: {x: -0, y: -0.2472744, z: -0, w: 0.9689455}
+  m_LocalPosition: {x: -87.44737, y: 22.188875, z: -319.52768}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -7088,8 +7115,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 9, y: 10}
-  orbitDuration: 24
+  flightRadius: {x: 24, y: 16}
+  orbitDuration: 34
   startingAngle: 20
   verticalSway: 0.8
   bankingAngle: 8
@@ -10084,8 +10111,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 383803423}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.9656144, z: -0, w: -0.2599787}
-  m_LocalPosition: {x: -36.94406, y: 28.268335, z: 0.61185575}
+  m_LocalRotation: {x: -0, y: 0.9823727, z: -0, w: -0.18693306}
+  m_LocalPosition: {x: -177.04593, y: 20.422785, z: -120.082436}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -10104,8 +10131,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 13, y: 6}
-  orbitDuration: 18
+  flightRadius: {x: 28, y: 19}
+  orbitDuration: 32
   startingAngle: 165
   verticalSway: 0.8
   bankingAngle: 8
@@ -10298,8 +10325,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 393286960}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7254613, z: -0, w: 0.68826294}
-  m_LocalPosition: {x: -272.61432, y: 24.029932, z: -306.02548}
+  m_LocalRotation: {x: -0, y: 0.73828954, z: -0, w: 0.67448395}
+  m_LocalPosition: {x: -254.17685, y: 21.02986, z: -246.81178}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -10318,8 +10345,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 15, y: 6}
-  orbitDuration: 18
+  flightRadius: {x: 32, y: 22}
+  orbitDuration: 30
   startingAngle: 262.5
   verticalSway: 0.8
   bankingAngle: 8
@@ -11580,8 +11607,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 419899718}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.8849825, z: -0, w: -0.46562433}
-  m_LocalPosition: {x: -243.09119, y: 15.90517, z: 553.88965}
+  m_LocalRotation: {x: -0, y: 0.879672, z: -0, w: -0.47558093}
+  m_LocalPosition: {x: -101.72913, y: 13.010742, z: -57.313614}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -11600,8 +11627,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 3}
-  orbitDuration: 12
+  flightRadius: {x: 7, y: 5}
+  orbitDuration: 20
   startingAngle: 132.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -11783,6 +11810,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: -7619261397340321335, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: -6740610821083699484, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
       propertyPath: m_Layer
       value: 3
@@ -11844,6 +11875,10 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 2878446500033052335, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4011334634880970377, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
@@ -11957,6 +11992,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8309343611692363984, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 713460380}
+    - targetCorrespondingSourceObject: {fileID: -7619261397340321335, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 74732991}
+    - targetCorrespondingSourceObject: {fileID: 4011334634880970377, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1209273265}
   m_SourcePrefab: {fileID: 100100000, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
 --- !u!1 &427698998
 GameObject:
@@ -12784,8 +12825,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 480232176}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.49401978, z: -0, w: 0.8694507}
-  m_LocalPosition: {x: -252.6257, y: 13.818318, z: -240.80292}
+  m_LocalRotation: {x: -0, y: -0.41940317, z: -0, w: 0.9078001}
+  m_LocalPosition: {x: -252.6377, y: 13.618242, z: -215.78606}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -12804,8 +12845,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 1.5}
-  orbitDuration: 14
+  flightRadius: {x: 7, y: 5}
+  orbitDuration: 20
   startingAngle: 40
   verticalSway: 0.3
   bankingAngle: 8
@@ -13863,7 +13904,7 @@ Transform:
   m_GameObject: {fileID: 518015444}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -243.1, y: 23.822876, z: -249.5}
+  m_LocalPosition: {x: -276, y: 21.728401, z: -300}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -13882,8 +13923,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 9, y: 6}
-  orbitDuration: 18
+  flightRadius: {x: 24, y: 16}
+  orbitDuration: 28
   startingAngle: 0
   verticalSway: 0.8
   bankingAngle: 8
@@ -15085,8 +15126,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 571774295}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.88864577, z: -0, w: 0.45859426}
-  m_LocalPosition: {x: 78.834, y: 22.756872, z: -521.8419}
+  m_LocalRotation: {x: -0, y: 0.9130454, z: -0, w: 0.40785798}
+  m_LocalPosition: {x: -130.38731, y: 22.462767, z: -68.392746}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -15105,8 +15146,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 11, y: 6}
-  orbitDuration: 24
+  flightRadius: {x: 32, y: 22}
+  orbitDuration: 34
   startingAngle: 217.5
   verticalSway: 0.8
   bankingAngle: 8
@@ -19190,8 +19231,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 693898183}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.9369976, z: -0, w: 0.34933582}
-  m_LocalPosition: {x: -282.27698, y: 24.515818, z: -258.51648}
+  m_LocalRotation: {x: -0, y: 0.93851656, z: -0, w: 0.3452343}
+  m_LocalPosition: {x: -344.24872, y: 22.319132, z: -244.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -19210,8 +19251,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 9, y: 6}
-  orbitDuration: 22
+  flightRadius: {x: 28, y: 19}
+  orbitDuration: 28
   startingAngle: 210
   verticalSway: 0.8
   bankingAngle: 8
@@ -20466,8 +20507,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 727138132}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7960895, z: -0, w: 0.60517895}
-  m_LocalPosition: {x: -294.53348, y: 26.616503, z: -301.85547}
+  m_LocalRotation: {x: -0, y: 0.81760633, z: -0, w: 0.57577765}
+  m_LocalPosition: {x: -184.77596, y: 18.031467, z: -359.51422}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -20486,8 +20527,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 15, y: 8}
-  orbitDuration: 22
+  flightRadius: {x: 32, y: 22}
+  orbitDuration: 32
   startingAngle: 242.5
   verticalSway: 0.8
   bankingAngle: 8
@@ -21215,7 +21256,7 @@ Transform:
   m_GameObject: {fileID: 758275376}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.9395773, z: -0, w: -0.34233686}
-  m_LocalPosition: {x: 16.347452, y: 38.461918, z: 300.00308}
+  m_LocalPosition: {x: -76.91491, y: 13.040834, z: -223.13211}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -21234,8 +21275,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 2.5}
-  orbitDuration: 16
+  flightRadius: {x: 6, y: 5}
+  orbitDuration: 18
   startingAngle: 145
   verticalSway: 0.3
   bankingAngle: 8
@@ -24154,8 +24195,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 872834416}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.68338186, z: -0, w: 0.7300611}
-  m_LocalPosition: {x: -561.9294, y: 13.237908, z: 535.4209}
+  m_LocalRotation: {x: -0, y: -0.66454965, z: -0, w: 0.7472441}
+  m_LocalPosition: {x: -140.95811, y: 13.425379, z: -127.06077}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -24174,8 +24215,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 1.5}
-  orbitDuration: 16
+  flightRadius: {x: 6, y: 4}
+  orbitDuration: 18
   startingAngle: 80
   verticalSway: 0.3
   bankingAngle: 8
@@ -25919,8 +25960,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 933891723}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.83693445, z: -0, w: 0.54730314}
-  m_LocalPosition: {x: -288.24786, y: 13.243653, z: -216.36479}
+  m_LocalRotation: {x: -0, y: -0.84350115, z: -0, w: 0.53712744}
+  m_LocalPosition: {x: -315.44147, y: 13.231703, z: -237.72339}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -25939,8 +25980,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 2.5}
-  orbitDuration: 20
+  flightRadius: {x: 6, y: 4}
+  orbitDuration: 18
   startingAngle: 125
   verticalSway: 0.3
   bankingAngle: 8
@@ -27120,8 +27161,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 987646164}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.3919719, z: -0, w: 0.91997725}
-  m_LocalPosition: {x: 249.85373, y: 27.643377, z: -373.60843}
+  m_LocalRotation: {x: -0, y: -0.2376859, z: -0, w: 0.9713421}
+  m_LocalPosition: {x: -222.56494, y: 13.568543, z: -138.69125}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -27140,8 +27181,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 2}
-  orbitDuration: 20
+  flightRadius: {x: 5, y: 5}
+  orbitDuration: 16
   startingAngle: 27.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -27512,8 +27553,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 996649163}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.5660342, z: -0, w: 0.82438177}
-  m_LocalPosition: {x: 107.01994, y: 38.39094, z: -423.3977}
+  m_LocalRotation: {x: -0, y: -0.5635699, z: -0, w: 0.8260684}
+  m_LocalPosition: {x: -66, y: 21.791697, z: -203.54552}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -27532,8 +27573,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 9, y: 6}
-  orbitDuration: 26
+  flightRadius: {x: 28, y: 19}
+  orbitDuration: 34
   startingAngle: 60
   verticalSway: 0.8
   bankingAngle: 8
@@ -31856,6 +31897,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1205589531}
   m_Mesh: {fileID: -7672157882097804489, guid: e00d002fea1461e499bf284e3b1f16a1, type: 3}
+--- !u!1 &1209273261 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4011334634880970377, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
+  m_PrefabInstance: {fileID: 427345532}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1209273265
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1209273261}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4805117840084503787, guid: 93c858a4204d93d4281e1882189f16b0, type: 3}
 --- !u!1 &1209902090
 GameObject:
   m_ObjectHideFlags: 0
@@ -32348,8 +32416,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1221216326}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.68753225, z: -0, w: 0.72615385}
-  m_LocalPosition: {x: -260.42944, y: 13.470781, z: -289.845}
+  m_LocalRotation: {x: -0, y: 0.68197507, z: -0, w: 0.73137546}
+  m_LocalPosition: {x: -291.5642, y: 13.610465, z: -309.98477}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -32368,7 +32436,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 2.5}
+  flightRadius: {x: 5, y: 4}
   orbitDuration: 16
   startingAngle: 275
   verticalSway: 0.3
@@ -37444,8 +37512,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1442228405}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.350082, z: -0, w: 0.93671906}
-  m_LocalPosition: {x: -231.8517, y: 13.812531, z: -206.64659}
+  m_LocalRotation: {x: -0, y: -0.48025075, z: -0, w: 0.8771313}
+  m_LocalPosition: {x: -239.34743, y: 11.525099, z: -320.03323}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -37464,7 +37532,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 2, y: 3}
+  flightRadius: {x: 6, y: 5}
   orbitDuration: 18
   startingAngle: 52.5
   verticalSway: 0.3
@@ -38113,8 +38181,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1475093218}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.56471056, z: -0, w: 0.825289}
-  m_LocalPosition: {x: -246.72714, y: 13.293062, z: -286.1842}
+  m_LocalRotation: {x: -0, y: 0.53729963, z: -0, w: 0.8433914}
+  m_LocalPosition: {x: -115.88691, y: 13.600806, z: -323.53152}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -38133,8 +38201,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 2.5}
-  orbitDuration: 12
+  flightRadius: {x: 5, y: 5}
+  orbitDuration: 16
   startingAngle: 295
   verticalSway: 0.3
   bankingAngle: 8
@@ -40166,7 +40234,7 @@ Transform:
   m_GameObject: {fileID: 1567960645}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.15983067, z: -0, w: 0.9871445}
-  m_LocalPosition: {x: -236.75444, y: 13.395968, z: -255.30188}
+  m_LocalPosition: {x: -322.1422, y: 13.20343, z: -229.86575}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -40185,7 +40253,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 2}
+  flightRadius: {x: 6, y: 4}
   orbitDuration: 18
   startingAngle: 347.5
   verticalSway: 0.3
@@ -40689,8 +40757,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1589738950}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.8739993, z: -0, w: -0.48592716}
-  m_LocalPosition: {x: -311.56378, y: 6.9796896, z: 335.33847}
+  m_LocalRotation: {x: -0, y: -0.78432435, z: -0, w: 0.620351}
+  m_LocalPosition: {x: -309.67877, y: 13.141944, z: -137.30449}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -40709,8 +40777,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 2, y: 3}
-  orbitDuration: 16
+  flightRadius: {x: 7, y: 4}
+  orbitDuration: 20
   startingAngle: 112.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -42690,8 +42758,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1666744302}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.6204323, z: -0, w: 0.78426}
-  m_LocalPosition: {x: -247.63202, y: 13.694949, z: -197.977}
+  m_LocalRotation: {x: -0, y: -0.59130967, z: -0, w: 0.8064446}
+  m_LocalPosition: {x: -100.49647, y: 7.204965, z: -326.2314}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -42710,8 +42778,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 3}
-  orbitDuration: 14
+  flightRadius: {x: 5, y: 5}
+  orbitDuration: 16
   startingAngle: 72.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -43771,8 +43839,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1723763602}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.6465218, z: -0, w: 0.7628955}
-  m_LocalPosition: {x: -228.21356, y: 21.751316, z: -559.9648}
+  m_LocalRotation: {x: -0, y: 0.6611815, z: -0, w: 0.75022596}
+  m_LocalPosition: {x: -321.48492, y: 13.245491, z: -132.90518}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -43791,8 +43859,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 4, y: 3}
-  orbitDuration: 18
+  flightRadius: {x: 7, y: 4}
+  orbitDuration: 20
   startingAngle: 282.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -47503,8 +47571,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1846046302}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.2691237, z: -0, w: 0.9631056}
-  m_LocalPosition: {x: 286.04288, y: 29.675983, z: -143.13722}
+  m_LocalRotation: {x: -0, y: 0.30046713, z: -0, w: 0.9537922}
+  m_LocalPosition: {x: -213.24861, y: 20.20997, z: -141.7619}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -47523,8 +47591,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 13, y: 10}
-  orbitDuration: 20
+  flightRadius: {x: 24, y: 16}
+  orbitDuration: 30
   startingAngle: 335
   verticalSway: 0.8
   bankingAngle: 8
@@ -48642,8 +48710,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1892670695}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.48098868, z: -0, w: 0.8767268}
-  m_LocalPosition: {x: -504.37097, y: 14.027106, z: -244.14648}
+  m_LocalRotation: {x: -0, y: 0.55185264, z: -0, w: 0.83394164}
+  m_LocalPosition: {x: -154.7762, y: 13.050888, z: -122.373566}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -48662,8 +48730,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 3}
-  orbitDuration: 14
+  flightRadius: {x: 6, y: 4}
+  orbitDuration: 18
   startingAngle: 302.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -49508,8 +49576,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1932957986}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.89115447, z: -0, w: -0.45370007}
-  m_LocalPosition: {x: -284.746, y: 13.224261, z: -231.2615}
+  m_LocalRotation: {x: -0, y: 0.910404, z: -0, w: -0.41372046}
+  m_LocalPosition: {x: -311.6864, y: 13.730209, z: -291.29764}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -49528,8 +49596,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 3, y: 2}
-  orbitDuration: 14
+  flightRadius: {x: 5, y: 4}
+  orbitDuration: 16
   startingAngle: 137.5
   verticalSway: 0.3
   bankingAngle: 8
@@ -52357,8 +52425,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2045640738}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.9791547, z: -0, w: 0.20311595}
-  m_LocalPosition: {x: -421.91245, y: 23.353636, z: -463.2006}
+  m_LocalRotation: {x: -0, y: 0.9769768, z: -0, w: 0.21334559}
+  m_LocalPosition: {x: -345.51895, y: 21.335138, z: -141.61552}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -52377,8 +52445,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 11, y: 8}
-  orbitDuration: 18
+  flightRadius: {x: 32, y: 22}
+  orbitDuration: 28
   startingAngle: 197.5
   verticalSway: 0.8
   bankingAngle: 8
@@ -53378,8 +53446,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2084362457}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.9807853, z: -0, w: -0.19509037}
-  m_LocalPosition: {x: -289.05612, y: 13.311476, z: -239.19505}
+  m_LocalRotation: {x: -0, y: 0.9512253, z: -0, w: -0.30849716}
+  m_LocalPosition: {x: -168.46716, y: 6.9874396, z: -344.46927}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -53398,7 +53466,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae0159802a32f94681acb80a7db6f63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmbientFlyer
-  flightRadius: {x: 2, y: 2}
+  flightRadius: {x: 7, y: 4}
   orbitDuration: 20
   startingAngle: 157.5
   verticalSway: 0.3
