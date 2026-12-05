@@ -25,7 +25,6 @@ public sealed class AmbientFlyer : MonoBehaviour
     private float nextWingUpdate;
     private Mesh sourceMesh;
     private Mesh animatedMesh;
-    private Renderer visualRenderer;
     private Vector3[] restVertices;
     private Vector3[] restNormals;
     private Vector3[] vertices;
@@ -45,7 +44,6 @@ public sealed class AmbientFlyer : MonoBehaviour
         animatedMesh.name = sourceMesh.name + " (Flight)";
         animatedMesh.MarkDynamic();
         visualMesh.sharedMesh = animatedMesh;
-        visualRenderer = visualMesh.GetComponent<Renderer>();
         restVertices = sourceMesh.vertices;
         restNormals = sourceMesh.normals;
         vertices = (Vector3[])restVertices.Clone();
@@ -68,8 +66,7 @@ public sealed class AmbientFlyer : MonoBehaviour
             transform.localRotation = Quaternion.LookRotation(direction) *
                 Quaternion.Euler(0f, 0f, Mathf.Sin(phase) * bankingAngle);
 
-        if (animatedMesh != null && elapsed >= nextWingUpdate &&
-            (visualRenderer == null || visualRenderer.isVisible))
+        if (animatedMesh != null && elapsed >= nextWingUpdate)
         {
             nextWingUpdate = elapsed + 1f / 30f;
             AnimateWings();
